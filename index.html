@@ -447,7 +447,8 @@
     }
     .profile-info { position: relative; z-index: 1; }
     .profile-info h3 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 4px; color: var(--text); }
-    .profile-info .role { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 22px; }
+    .profile-info .role { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 10px; }
+    .profile-summary { max-width: 700px; color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65; margin-bottom: 22px; }
     .profile-meta { display: flex; flex-wrap: wrap; gap: 10px; }
     .profile-meta-item {
       display: inline-flex; align-items: center; gap: 7px;
@@ -545,6 +546,24 @@
     .tile-wide { grid-column: span 8; min-height: 380px; }
     .tile-half { grid-column: span 4; }
     .tile-banner { grid-column: span 6; min-height: 230px; }
+    .featured-project { grid-column: span 12; min-height: 520px; cursor: default; }
+    .featured-project img { object-position: center 26%; }
+    .featured-project::after {
+      background: linear-gradient(90deg, rgba(20,20,40,0.94) 0%, rgba(20,20,40,0.78) 42%, rgba(20,20,40,0.22) 100%);
+    }
+    .featured-project .tile-overlay {
+      top: 0; bottom: auto; max-width: 820px; padding: clamp(30px, 5vw, 58px);
+      transform: none;
+    }
+    .featured-project:hover .tile-overlay { transform: none; }
+    .featured-project .tile-type { color: #ffd166; }
+    .featured-project .tile-overlay h3 { font-size: clamp(1.8rem, 4vw, 3.25rem); max-width: 760px; margin-bottom: 16px; }
+    .tile-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 18px; font-size: 14px; color: rgba(255,255,255,0.84); }
+    .tile-meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .tile-meta span::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #ffd166; flex-shrink: 0; }
+    .tile-description { max-width: 680px; font-size: 15px !important; line-height: 1.65; color: rgba(255,255,255,0.82) !important; margin-bottom: 18px; }
+    .tile-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tile-tools span { padding: 6px 10px; border: 1px solid rgba(255,255,255,0.22); border-radius: 980px; background: rgba(255,255,255,0.08); font-size: 12px; color: rgba(255,255,255,0.9); }
 
     .tile-link-chip {
       display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
@@ -558,7 +577,10 @@
 
     @media (max-width: 768px) {
       .gallery { grid-template-columns: 1fr; }
-      .tile-wide, .tile-half, .tile-banner { grid-column: span 1; }
+      .tile-wide, .tile-half, .tile-banner, .featured-project { grid-column: span 1; }
+      .featured-project { min-height: 660px; }
+      .featured-project::after { background: linear-gradient(180deg, rgba(20,20,40,0.18) 18%, rgba(20,20,40,0.9) 78%); }
+      .featured-project .tile-overlay { top: auto; bottom: 0; padding: 28px; }
     }
 
     /* ===== MARQUEE ===== */
@@ -986,8 +1008,8 @@
         <span class="line"><span class="gradient">Visual Designer</span></span>
       </h1>
       <p class="hero-subtitle">
-        I'm <strong>Nikhil Mahajan</strong>, a visual creator from Amritsar, Punjab, India.
-        I build AI-assisted visuals, brand concepts, digital campaigns, thumbnails and motion-rich creative work.
+        I'm <strong>Nikhil Mahajan</strong>, a freelance AI video creator and digital content designer from Amritsar, Punjab, India.
+        I produce paid international client videos alongside AI-assisted visuals, brand concepts, digital campaigns, thumbnails and motion-rich creative work.
       </p>
       <div class="hero-actions">
         <a href="#" class="btn-primary magnetic" onclick="switchTab('animation');return false;">
@@ -1012,7 +1034,8 @@
         </div>
         <div class="profile-info">
           <h3>Nikhil Mahajan</h3>
-          <p class="role">Graphic Design &middot; AI Visuals &middot; Video Creation</p>
+          <p class="role">Freelance AI Video Creator &amp; Digital Content Designer (Apr 2025 &ndash; Present)</p>
+          <p class="profile-summary">Paid international client video production alongside AI-assisted content creation, from concept development and generative workflows through polished, social-ready delivery.</p>
           <div class="profile-meta">
             <span class="profile-meta-item"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Creator</span>
             <span class="profile-meta-item"><i class="fa-solid fa-bezier-curve"></i> Visual Design</span>
@@ -1031,6 +1054,27 @@
         <p class="section-desc">Brand concepts, social campaigns, channel artwork and AI-assisted visuals.</p>
       </div>
       <div class="gallery reveal-stagger">
+        <article class="tile featured-project" data-link="https://www.facebook.com/share/v/1ESU6b9Kj7/">
+          <div class="card-shine"></div>
+          <img src="assets/WhatsApp_Image_2026-12-03_at_7.54.59_PM.jpeg" alt="VASQUEZ: Born Into A Legacy — Book One book cover" class="parallax-img" loading="eager">
+          <span class="tile-index">Featured</span>
+          <div class="tile-overlay">
+            <div class="tile-type">Paid International Client &middot; Official Book Trailer</div>
+            <h3>VASQUEZ: Born Into A Legacy &ndash; Book One (Official Book Trailer)</h3>
+            <div class="tile-meta">
+              <span>Jimmy Majette Jr. / 258 Publishing (USA)</span>
+              <span>Nov 24 &ndash; Nov 26, 2026</span>
+            </div>
+            <p class="tile-description">Produced and delivered a multi-scene AI-generated promotional book trailer from concept to final commercial release, integrating official 258 Publishing branding and client revisions.</p>
+            <div class="tile-tools">
+              <span>Google Flow</span>
+              <span>Generative AI Workflows</span>
+              <span>CapCut</span>
+              <span>Canva</span>
+            </div>
+            <a class="tile-link-chip" href="https://www.facebook.com/share/v/1ESU6b9Kj7/" target="_blank" rel="noopener noreferrer">Watch Official Trailer <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
         <article class="tile tile-wide" data-link="https://canva.link/7f2xmlsh9fvt0ib">
           <div class="card-shine"></div>
           <img src="assets/pepsi-concept.png" alt="Pepsi cola can visual design concept" class="parallax-img" loading="lazy">
