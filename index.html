@@ -565,14 +565,17 @@
     .tile-tools { display: flex; flex-wrap: wrap; gap: 8px; }
     .tile-tools span { padding: 6px 10px; border: 1px solid rgba(255,255,255,0.22); border-radius: 980px; background: rgba(255,255,255,0.08); font-size: 12px; color: rgba(255,255,255,0.9); }
 
+    .featured-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .tile-link-chip {
-      display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
-      padding: 8px 16px; border-radius: 980px;
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 18px;
+      padding: 10px 16px; border-radius: 980px;
       background: linear-gradient(135deg, #007aff, #7c3aed); color: #fff;
       font-size: 12px; font-weight: 700; letter-spacing: 0.01em;
       transition: transform 0.2s var(--ease-spring), box-shadow 0.3s;
       position: relative; z-index: 4;
     }
+    .tile-link-chip.facebook { background: #1877f2; }
+    .tile-link-chip.youtube { background: #ff3b30; }
     .tile-link-chip:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(0,122,255,0.3); }
 
     @media (max-width: 768px) {
@@ -1018,6 +1021,9 @@
         <a href="https://youtube.com/@bms-ke-laadle" target="_blank" rel="noopener noreferrer" class="btn-secondary magnetic">
           <i class="fa-brands fa-youtube"></i> BMS Ke Laadle
         </a>
+        <a href="assets/Nikhil_Mahajan_dec_3,26 copy.pdf" class="btn-secondary magnetic" download>
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </a>
       </div>
       <div class="hero-scroll">
         <span>Scroll</span>
@@ -1072,7 +1078,10 @@
               <span>CapCut</span>
               <span>Canva</span>
             </div>
-            <a class="tile-link-chip" href="https://www.facebook.com/share/v/1ESU6b9Kj7/" target="_blank" rel="noopener noreferrer">Watch Official Trailer <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <div class="featured-actions">
+              <a class="tile-link-chip facebook" href="https://www.facebook.com/share/v/1ESU6b9Kj7/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i> Watch on Facebook <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a class="tile-link-chip youtube" href="https://youtu.be/MQ87E-zVlNM?si=Sq9N2mUR7EnQa2_Z" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
           </div>
         </article>
         <article class="tile tile-wide" data-link="https://canva.link/7f2xmlsh9fvt0ib">
