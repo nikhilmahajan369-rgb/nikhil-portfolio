@@ -556,6 +556,12 @@
       transform: none;
     }
     .featured-project:hover .tile-overlay { transform: none; }
+    .automation-project { background: linear-gradient(135deg, #082f49 0%, #0f766e 54%, #0f172a 100%); }
+    .automation-project::after { background: linear-gradient(90deg, rgba(2,6,23,0.94) 0%, rgba(8,47,73,0.78) 48%, rgba(15,118,110,0.24) 100%); }
+    .automation-project .tile-type { color: #5eead4; }
+    .automation-project .tile-meta span::before { background: #5eead4; }
+    .automation-project .tile-link-chip { background: #0f766e; }
+    .automation-project .tile-link-chip:hover { box-shadow: 0 4px 16px rgba(15,118,110,0.35); }
     .featured-project .tile-type { color: #ffd166; }
     .featured-project .tile-overlay h3 { font-size: clamp(1.8rem, 4vw, 3.25rem); max-width: 760px; margin-bottom: 16px; }
     .tile-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 18px; font-size: 14px; color: rgba(255,255,255,0.84); }
@@ -1081,6 +1087,25 @@
             <div class="featured-actions">
               <a class="tile-link-chip facebook" href="https://www.facebook.com/share/v/1ESU6b9Kj7/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i> Watch on Facebook <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
               <a class="tile-link-chip youtube" href="https://youtu.be/MQ87E-zVlNM?si=Sq9N2mUR7EnQa2_Z" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="tile featured-project automation-project" data-link="https://docs.google.com/forms/d/e/1FAIpQLSdfJsTZavrE_eos4Gm2GIWU-Xnwd4oC_c4kUX7RfMLrxyTyqA/viewform">
+          <div class="card-shine"></div>
+          <span class="tile-index">New</span>
+          <div class="tile-overlay">
+            <div class="tile-type">AI Automation &amp; Workflow</div>
+            <h3>AI Lead Response Automation System</h3>
+            <p class="tile-description">Built an end-to-end automated lead intake and email drafting pipeline. When a client submits an inquiry via Google Forms, the response is logged in Google Sheets, processed by Make.com using Gemini 2.5 Flash with structured prompt engineering, and saved as a clean, personalized 3-line reply draft directly in Gmail.</p>
+            <div class="tile-tools">
+              <span>Google Forms</span>
+              <span>Google Sheets</span>
+              <span>Make.com</span>
+              <span>Gemini 2.5 Flash</span>
+              <span>Gmail</span>
+            </div>
+            <div class="featured-actions">
+              <a class="tile-link-chip" href="https://docs.google.com/forms/d/e/1FAIpQLSdfJsTZavrE_eos4Gm2GIWU-Xnwd4oC_c4kUX7RfMLrxyTyqA/viewform" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Test Live Form</a>
             </div>
           </div>
         </article>
